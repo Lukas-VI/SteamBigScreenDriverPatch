@@ -2,6 +2,10 @@
 
 Patch Lenovo ThinkBook `Fn+F9` from the stock Lenovo support page into a silent `Steam Big Picture` toggle.
 
+## Demo
+
+Watch the 48-second animated intro: [`docs/demo.mp4`](docs/demo.mp4)
+
 ## What It Does
 
 - Replaces the stock `Fn+F9` service-key target inside `FnHotkeyUtility.exe`
